@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Saudi Airline - Connecting the Kingdom to the World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #003366;
+    }
+
+    /* Background Image */
+    .hero {
+      background-image: url("https://conventgarden-euwest2-dev-s3.s3.eu-west-2.amazonaws.com/Saudi_Arabian_Airlines_Saudia_Cover_1920x1080_ab0e317843.webp");
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      background-color: rgba(0, 76, 153, 0.9);
+      color: white;
+      padding: 0 2rem;
+      height: 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      height: 100%;
+    }
+
+    .logo-box {
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-box img {
+      height: 100%;
+      width: auto;
+      display: block;
+    }
+
+    .logo strong {
+      font-size: 1.4rem;
+      line-height: 1.2;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 1rem;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .top-actions input,
+    .top-actions select {
+      padding: 0.3rem;
+      border-radius: 4px;
+      border: none;
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    input {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.3rem;
+    }
+
+    button {
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .social a {
+      margin: 0 0.5rem;
+      color: #cce6ff;
+      text-decoration: none;
+    }
+
+    .social a:hover {
+      text-decoration: underline;
+    }
+
+    .accessibility {
+      display: block;
+      margin-top: 0.5rem;
+      color: #cce6ff;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 1rem;
+        height: auto;
+      }
+
+      .logo-box img {
+        height: 50px;
+      }
+
+      .logo strong {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="hero">
+    <header>
+      <div class="logo">
+        <div class="logo-box">
+          <!-- شعار Saudia Airlines -->
+          <img src="https://inflightfeed.com/wp-content/uploads/2014/04/SV_Saudia_SaudiArabia_Dec2022_v3.png" alt="Saudia Airlines Logo" />
+        </div>
+        <strong>Saudi Airline - Connecting the Kingdom to the World</strong>
+      </div>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Flights</a>
+        <a href="login.html">Login</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="top-actions">
+        <input type="search" placeholder="Search" aria-label="Search" />
+        <select aria-label="Language selector">
+          <option>EN</option>
+          <option>AR</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Search Flights</h2>
+        <form>
+          <label>
+            From
+            <input type="text" />
+          </label>
+
+          <label>
+            To
+            <input type="text" />
+          </label>
+
+          <label>
+            Date
+            <input type="date" />
+          </label>
+
+          <button type="submit">Search</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Special Offers</h2>
+        <p>Fly safely and comfortably with SAUDI Airlines.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Contact: support@saudiairlines.com</p>
+
+      <div class="social">
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+
+      <a href="#" class="accessibility">Accessibility</a>
+    </footer>
+  </div>
+</body>
+</html>
